@@ -1,6 +1,10 @@
 # FRC RADIO (VH‐109)
 
 ## Ports
+* RIO
+* AUX 1
+* AUX 2
+* DS
 
 ## RIO Port:
 * Input voltage: 4.5–19V
